@@ -8,7 +8,7 @@
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/710da43babb2043f9f6ad0e50023e31167d94708/header.jpg",
       "startDate": "2026-10-25",
       "endDate": "",
-      "hours": 0,
+      "hours": 22,
       "rating": null,
       "hltb": {
         "main": null,
@@ -23,7 +23,7 @@
         "RPG"
       ],
       "addedAt": "2026-10-25T18:34:13.000Z",
-      "updatedAt": "2026-10-25T18:34:13.000Z"
+      "updatedAt": "2026-11-01T15:28:24.000Z"
     },
     {
       "id": "e0b47eef-9634-440a-9fd7-dbd5ce18e03e",
@@ -32,7 +32,7 @@
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/8271f38ef726e44a5893374b8ebe8a2852c55b19/header_alt_assets_1_french.jpg",
       "startDate": "2026-10-25",
       "endDate": "",
-      "hours": 0,
+      "hours": 55,
       "rating": null,
       "hltb": {
         "main": 57,
@@ -47,7 +47,7 @@
         "RPG"
       ],
       "addedAt": "2026-10-25T18:34:13.000Z",
-      "updatedAt": "2026-10-25T18:34:13.000Z"
+      "updatedAt": "2026-11-01T15:28:24.000Z"
     },
     {
       "id": "c7853f76-59dc-4540-94fa-a68d255f3a56",
@@ -56,7 +56,7 @@
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/header.jpg",
       "startDate": "2026-10-25",
       "endDate": "",
-      "hours": 0,
+      "hours": 5,
       "rating": null,
       "hltb": {
         "main": 24,
@@ -72,7 +72,57 @@
         "RPG"
       ],
       "addedAt": "2026-10-25T18:34:13.000Z",
-      "updatedAt": "2026-10-25T18:34:13.000Z"
+      "updatedAt": "2026-11-01T15:28:24.000Z"
+    },
+    {
+      "id": "6ae0c9d0-f757-405e-8d55-79234a0e6c03",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "status": "todo",
+      "cover": "https://nintendoeverything.com/wp-content/uploads/Zelda-OCarina-of-Time-release-date-remake-2.jpg",
+      "startDate": "",
+      "endDate": "",
+      "hours": 0,
+      "rating": null,
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "completionist": null
+      },
+      "sessions": [],
+      "priority": 1,
+      "notes": "Remake Switch 2. À lancer dès la sortie.",
+      "released": "2026-11-05",
+      "genres": [
+        "Action",
+        "Aventure"
+      ],
+      "addedAt": "2026-11-01T15:28:24.000Z",
+      "updatedAt": "2026-11-01T15:28:24.000Z"
+    },
+    {
+      "id": "ff07d80a-610d-42a0-b34b-9f11ac87cdee",
+      "title": "Cyberpunk 2077: Ultimate Edition",
+      "status": "todo",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg",
+      "startDate": "",
+      "endDate": "",
+      "hours": 0,
+      "rating": null,
+      "hltb": {
+        "main": 40.5,
+        "extra": 83,
+        "completionist": 128
+      },
+      "sessions": [],
+      "priority": 2,
+      "notes": "Version Switch 2 : jeu de base + extension Phantom Liberty.",
+      "released": "2020-12-10",
+      "genres": [
+        "RPG",
+        "Action"
+      ],
+      "addedAt": "2026-11-01T15:28:24.000Z",
+      "updatedAt": "2026-11-01T15:28:24.000Z"
     }
   ]
 }
