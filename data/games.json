@@ -17,18 +17,18 @@
       },
       "sessions": [],
       "priority": null,
-      "notes": "",
+      "notes": "Switch 2. Environ 10 h restantes : à finir avant FF7 (fin décembre).",
       "released": "2026-10-22",
       "genres": [
         "RPG"
       ],
       "addedAt": "2026-10-25T18:34:13.000Z",
-      "updatedAt": "2026-11-01T15:28:24.000Z"
+      "updatedAt": "2026-12-13T22:17:20.000Z"
     },
     {
       "id": "e0b47eef-9634-440a-9fd7-dbd5ce18e03e",
       "title": "The Witcher 3: Wild Hunt – Remastered",
-      "status": "playing",
+      "status": "todo",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/8271f38ef726e44a5893374b8ebe8a2852c55b19/header_alt_assets_1_french.jpg",
       "startDate": "2026-10-25",
       "endDate": "",
@@ -40,19 +40,19 @@
         "completionist": 189
       },
       "sessions": [],
-      "priority": null,
-      "notes": "",
+      "priority": 2,
+      "notes": "Switch 2. Niveau 25. À reprendre après FF7 (vers mi-février).",
       "released": "2026-09-29",
       "genres": [
         "RPG"
       ],
       "addedAt": "2026-10-25T18:34:13.000Z",
-      "updatedAt": "2026-11-01T15:28:24.000Z"
+      "updatedAt": "2026-12-13T22:17:20.000Z"
     },
     {
       "id": "c7853f76-59dc-4540-94fa-a68d255f3a56",
       "title": "Kingdom Hearts Final Mix",
-      "status": "playing",
+      "status": "paused",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/header.jpg",
       "startDate": "2026-10-25",
       "endDate": "",
@@ -65,19 +65,19 @@
       },
       "sessions": [],
       "priority": null,
-      "notes": "",
+      "notes": "Switch 2.",
       "released": "",
       "genres": [
         "Action",
         "RPG"
       ],
       "addedAt": "2026-10-25T18:34:13.000Z",
-      "updatedAt": "2026-11-01T15:28:24.000Z"
+      "updatedAt": "2026-12-13T22:17:20.000Z"
     },
     {
       "id": "6ae0c9d0-f757-405e-8d55-79234a0e6c03",
       "title": "The Legend of Zelda: Ocarina of Time",
-      "status": "todo",
+      "status": "done",
       "cover": "https://nintendoeverything.com/wp-content/uploads/Zelda-OCarina-of-Time-release-date-remake-2.jpg",
       "startDate": "",
       "endDate": "",
@@ -89,7 +89,7 @@
         "completionist": null
       },
       "sessions": [],
-      "priority": 1,
+      "priority": null,
       "notes": "Remake Switch 2. À lancer dès la sortie.",
       "released": "2026-11-05",
       "genres": [
@@ -97,7 +97,7 @@
         "Aventure"
       ],
       "addedAt": "2026-11-01T15:28:24.000Z",
-      "updatedAt": "2026-11-01T15:28:24.000Z"
+      "updatedAt": "2026-12-13T22:17:20.000Z"
     },
     {
       "id": "ff07d80a-610d-42a0-b34b-9f11ac87cdee",
@@ -114,15 +114,137 @@
         "completionist": 128
       },
       "sessions": [],
-      "priority": 2,
-      "notes": "Version Switch 2 : jeu de base + extension Phantom Liberty.",
+      "priority": 3,
+      "notes": "Version Switch 2 : jeu de base + extension Phantom Liberty. Après The Witcher 3, pour ne pas enchaîner deux mondes ouverts CD Projekt.",
       "released": "2020-12-10",
       "genres": [
         "RPG",
         "Action"
       ],
       "addedAt": "2026-11-01T15:28:24.000Z",
-      "updatedAt": "2026-11-01T15:28:24.000Z"
+      "updatedAt": "2026-12-13T22:17:20.000Z"
+    },
+    {
+      "id": "0f30e4c9-8b01-42d7-b252-45546c03a0d0",
+      "title": "Grand Theft Auto VI",
+      "status": "playing",
+      "cover": "",
+      "startDate": "",
+      "endDate": "",
+      "hours": 0,
+      "rating": null,
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "completionist": null
+      },
+      "sessions": [],
+      "priority": null,
+      "notes": "PS5, sur le canapé (environ 4 h/semaine). Éviter le Remote Play sur Mac.",
+      "released": "",
+      "genres": [
+        "Action",
+        "Aventure"
+      ],
+      "addedAt": "2026-12-13T22:17:20.000Z",
+      "updatedAt": "2026-12-13T22:17:20.000Z"
+    },
+    {
+      "id": "b5c6cc05-441b-4ddc-be89-1304d9a3a164",
+      "title": "Final Fantasy VII",
+      "status": "todo",
+      "cover": "",
+      "startDate": "",
+      "endDate": "",
+      "hours": 0,
+      "rating": null,
+      "hltb": {
+        "main": 36.5,
+        "extra": 47,
+        "completionist": 81
+      },
+      "sessions": [],
+      "priority": 1,
+      "notes": "Switch 2. À finir avant Revelation (avril 2027) : objectif mi-février. Cap à passer : Junon. Boosters (vitesse ×3, sans combats) sur les passages connus.",
+      "released": "1997-01-31",
+      "genres": [
+        "RPG"
+      ],
+      "addedAt": "2026-12-13T22:17:20.000Z",
+      "updatedAt": "2026-12-13T22:17:20.000Z"
+    },
+    {
+      "id": "b0026872-1577-4af7-9212-d68495857b8d",
+      "title": "Red Dead Redemption 2",
+      "status": "todo",
+      "cover": "",
+      "startDate": "",
+      "endDate": "",
+      "hours": 0,
+      "rating": null,
+      "hltb": {
+        "main": 50.5,
+        "extra": 82,
+        "completionist": 175
+      },
+      "sessions": [],
+      "priority": 4,
+      "notes": "Steam Deck (ou branché sur la TV). À reprendre après GTA 6, trop proche pour les mener de front.",
+      "released": "2018-10-26",
+      "genres": [
+        "Action",
+        "Aventure"
+      ],
+      "addedAt": "2026-12-13T22:17:20.000Z",
+      "updatedAt": "2026-12-13T22:17:20.000Z"
+    },
+    {
+      "id": "6148260f-a2b2-4aec-a297-0157f67fee35",
+      "title": "Final Fantasy VII Remake (NG+)",
+      "status": "paused",
+      "cover": "",
+      "startDate": "",
+      "endDate": "",
+      "hours": 0,
+      "rating": null,
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "completionist": null
+      },
+      "sessions": [],
+      "priority": null,
+      "notes": "Switch 2. Déjà terminé : NG+ pas nécessaire avant Revelation.",
+      "released": "2020-04-10",
+      "genres": [
+        "RPG"
+      ],
+      "addedAt": "2026-12-13T22:17:20.000Z",
+      "updatedAt": "2026-12-13T22:17:20.000Z"
+    },
+    {
+      "id": "fb954c21-eccd-459c-a370-dd280edf2308",
+      "title": "Splatoon Raider",
+      "status": "paused",
+      "cover": "",
+      "startDate": "",
+      "endDate": "",
+      "hours": 0,
+      "rating": null,
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "completionist": null
+      },
+      "sessions": [],
+      "priority": null,
+      "notes": "Switch 2. Jeu d'appoint pour les sessions courtes en déplacement.",
+      "released": "",
+      "genres": [
+        "Action"
+      ],
+      "addedAt": "2026-12-13T22:17:20.000Z",
+      "updatedAt": "2026-12-13T22:17:20.000Z"
     }
   ]
 }
